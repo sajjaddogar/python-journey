@@ -1,10 +1,10 @@
-# Python Coding Practice 🐍
+# Python Coding Practice 
 
 Welcome to my Python coding practice section.
 
 This folder contains coding exercises, programming challenges, and solutions to improve my Python programming and logical thinking skills.
 
-## 📚 Practice Topics
+##  Practice Topics
 
 - Variables and Data Types
 - Conditional Statements
@@ -19,7 +19,7 @@ This folder contains coding exercises, programming challenges, and solutions to 
 - Object-Oriented Programming
 - Problem Solving
 
-## 🎯 Learning Goals
+##  Learning Goals
 
 - Strengthen Python programming fundamentals.
 - Improve logical thinking.
@@ -27,4 +27,4 @@ This folder contains coding exercises, programming challenges, and solutions to 
 - Write clean and readable code.
 - Practice coding consistently.
 
-**Consistency is the key to improvement!** 💪
+**Consistency is the key to improvement!** 
