@@ -4,7 +4,7 @@ This folder contains my Data Structures and Algorithms learning journey using Py
 
 My focus is on understanding data structures, implementing algorithms, and improving problem-solving skills.
 
-## 📚 Topics Covered
+##  Topics Covered
 
 ### Data Structures
 - Arrays and Lists
@@ -26,11 +26,11 @@ My focus is on understanding data structures, implementing algorithms, and impro
 - Time Complexity
 - Space Complexity
 
-## 🎯 Learning Goals
+##  Learning Goals
 
 - Understand fundamental data structures.
 - Implement common algorithms using Python.
 - Analyze time and space complexity.
 - Improve logical thinking and problem-solving skills.
 
-**Practice makes problem-solving better!** 💻
+**Practice makes problem-solving better!** 
