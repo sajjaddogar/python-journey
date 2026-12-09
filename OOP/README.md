@@ -4,7 +4,7 @@ Welcome to my Python Object-Oriented Programming (OOP) section.
 
 This folder contains my learning materials, practical examples, and coding exercises related to OOP concepts in Python.
 
-## 📚 Topics Covered
+##  Topics Covered
 
 - Classes and Objects
 - Constructors (`__init__`)
@@ -17,11 +17,11 @@ This folder contains my learning materials, practical examples, and coding exerc
 - Method Overriding
 - Exception Handling
 
-## 🎯 Learning Goals
+##  Learning Goals
 
 - Understand object-oriented programming concepts.
 - Write reusable and organized Python code.
 - Apply OOP principles in practical programs.
 - Develop object-oriented projects.
 
-**Learning OOP through practice!** 🚀
+**Learning OOP through practice!** 
