@@ -1,4 +1,4 @@
-# Python Projects 🚀
+# Python Projects 
 
 Welcome to my Python Projects section.
 
@@ -6,7 +6,7 @@ This folder contains practical projects developed during my 7-month Python learn
 
 My goal is to apply programming concepts to solve real-world problems.
 
-## 💻 Projects
+##  Projects
 
 Projects will be added here as I develop them.
 
@@ -19,17 +19,17 @@ Projects will be added here as I develop them.
 5. Expense Tracker
 6. File Management Application
 
-## 🛠️ Technologies
+##  Technologies
 
 - Python
 - MySQL (for database-based projects)
 - Git and GitHub
 
-## 🎯 Learning Goals
+##  Learning Goals
 
 - Apply Python concepts in practical applications.
 - Improve software development skills.
 - Practice problem-solving.
 - Build useful real-world applications.
 
-**Building projects, one step at a time!** 🚀
+**Building projects, one step at a time!** 
