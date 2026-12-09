@@ -1,10 +1,10 @@
-# 🐍 My Python Journey
+#  My Python Journey
 
 Welcome to my Python learning journey!
 
 I am a Final-Year BS Information Technology student, building my programming skills through consistent practice, problem-solving, and practical projects.
 
-## 🎯 Learning Objectives
+##  Learning Objectives
 
 - Strengthen Python programming skills.
 - Practice Object-Oriented Programming (OOP).
@@ -12,7 +12,7 @@ I am a Final-Year BS Information Technology student, building my programming ski
 - Solve programming problems.
 - Build real-world Python projects.
 
-## 📚 What You Will Find Here
+##  What You Will Find Here
 
 | Folder | Description |
 |---|---|
@@ -22,7 +22,7 @@ I am a Final-Year BS Information Technology student, building my programming ski
 | Projects | Practical Python projects |
 | Practice | Coding exercises and challenges |
 
-## 🛠️ Technologies
+##  Technologies
 
 - Python
 - Git & GitHub
